@@ -1,0 +1,16 @@
+midi:
+  port: null             # null = auto-select first port
+  cc_features: [20, 21, 22, 23, 24, 25, 26, 27]   # 8 NMF component knobs
+  cc_randomness: 1       # mod wheel
+  cc_grain_rate: 2       # grains/sec for held notes
+  cc_volume: 7
+
+audio:
+  device: null           # null = system default
+  sample_rate: 44100
+  block_size: 512
+
+synth:
+  grain_rate_default: 8.0    # Hz
+  volume_default: 0.7
+  max_active_grains: 32
